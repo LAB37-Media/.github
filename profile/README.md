@@ -2,12 +2,12 @@ We make films, run campaigns and build software at [LAB37](https://lab37.io/) in
 
 ## [Progg Timer](https://github.com/LAB37-Media/progg-timer)
 
-Four groups finish a round at the same time. The screen shows each group exactly where to go next.
+Halfway through a sled push, you’re looking at the floor. We wired the clock to WLED so you can see the changeover anyway. Three white pulses, red to rotate, then back to pink and blue.
 
-[![Progg Timer’s room preview shows 20 seconds to rotate and the next station for groups A to D](https://raw.githubusercontent.com/LAB37-Media/progg-timer/main/examples/Room.png)](https://timer.progg.app/#gym1=%5B%22Stations%22%2C%22Engine%20circuit%22%2C60%2C20%2C2%2C10%2C%5B%22SkiErg%22%2C%22Row%22%2C%22Sled%20push%22%2C%22Wall%20balls%22%5D%5D)
+[![The same gym during one changeover. White lights at 3, 2, 1, red at ROTATE, then pink and blue with 27 seconds left. Miami circuit has five stations, 3:30 work, 0:30 to rotate and two laps.](https://raw.githubusercontent.com/LAB37-Media/progg-timer/main/examples/Miami-circuit.png)](https://timer.progg.app/#gym1=%5B%22Stations%22%2C%22Miami%20circuit%22%2C210%2C30%2C2%2C10%2C%5B%22RowErg%22%2C%22SkiErg%22%2C%22Air%20runner%22%2C%22Sled%20push%22%2C%22Wall%20balls%22%5D%5D)
 
-[Open the workout](https://timer.progg.app/#gym1=%5B%22Stations%22%2C%22Engine%20circuit%22%2C60%2C20%2C2%2C10%2C%5B%22SkiErg%22%2C%22Row%22%2C%22Sled%20push%22%2C%22Wall%20balls%22%5D%5D) · [Download the offline timer](https://github.com/LAB37-Media/progg-timer/releases/latest/download/Progg-Timer.html) · [Explore the code](https://github.com/LAB37-Media/progg-timer)
+**The photo is a workout card.** Drop the [original PNG](https://raw.githubusercontent.com/LAB37-Media/progg-timer/main/examples/Miami-circuit.png) into [Progg Timer](https://timer.progg.app/) or [open the workout](https://timer.progg.app/#gym1=%5B%22Stations%22%2C%22Miami%20circuit%22%2C210%2C30%2C2%2C10%2C%5B%22RowErg%22%2C%22SkiErg%22%2C%22Air%20runner%22%2C%22Sled%20push%22%2C%22Wall%20balls%22%5D%5D). Choose **Preview → Rotate** to see where all five groups go.
 
-Choose **Preview**, then **Rotate**. At 1:10, group A leaves the SkiErg for the rower. Open **Inspect cues** to see how the timer assigns all four groups.
+The public timer simulates the lights. The gym uses a separate local controller.
 
-Built by [Erik](https://github.com/delarc0) at [LAB37](https://lab37.io/).
+[Explore the code](https://github.com/LAB37-Media/progg-timer) · [Download the offline timer](https://github.com/LAB37-Media/progg-timer/releases/latest/download/Progg-Timer.html) · Built by [Erik](https://github.com/delarc0) at [LAB37](https://lab37.io/)
