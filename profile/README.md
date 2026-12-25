@@ -2,9 +2,9 @@ We make films, run campaigns and build software at [LAB37](https://lab37.io/) in
 
 ## [Portfolio starter](https://github.com/LAB37-Media/portfolio-starter)
 
-A Swedish and English portfolio for photographers and filmmakers. Each film links to the price of a similar shoot. Clients can tap a picture in `/edit` and leave a note on it.
+A Swedish and English portfolio for photographers and filmmakers. Each film links to the price of a similar shoot. The template includes a private review page where clients can leave notes on individual photos.
 
-<a href="https://github.com/LAB37-Media/portfolio-starter">
+<a href="https://portfolio.lab37.io/en">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LAB37-Media/portfolio-starter/main/docs/phones-dark.png">
     <img src="https://raw.githubusercontent.com/LAB37-Media/portfolio-starter/main/docs/phones.png" alt="Phase Studio on three phones. A gallery of chrome rings, the orange Coil homepage and a half-day shoot with prices in SEK.">
@@ -13,7 +13,7 @@ A Swedish and English portfolio for photographers and filmmakers. Each film link
 
 We made the orange coil from 144 rings in Blender. Change the spacing or move the camera in [the scene file](https://github.com/LAB37-Media/portfolio-starter/blob/main/art/studio.py) to make your own loop.
 
-[Use the template](https://github.com/LAB37-Media/portfolio-starter/generate) · [Browse the code](https://github.com/LAB37-Media/portfolio-starter) · [Render the scenes](https://github.com/LAB37-Media/portfolio-starter/tree/main/art)
+[**Live demo**](https://portfolio.lab37.io/en) · [På svenska](https://portfolio.lab37.io) · [Use the template](https://github.com/LAB37-Media/portfolio-starter/generate) · [Render the scenes](https://github.com/LAB37-Media/portfolio-starter/tree/main/art)
 
 ## [Progg Timer](https://github.com/LAB37-Media/progg-timer)
 
