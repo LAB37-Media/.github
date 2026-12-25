@@ -1,19 +1,19 @@
 We make films, run campaigns and build software at [LAB37](https://lab37.io/) in Stockholm.
 
-## [Portfolio starter](https://github.com/LAB37-Media/portfolio-starter)
+## [Phase](https://github.com/LAB37-Media/phase)
 
-A Swedish and English portfolio for photographers and filmmakers. Each film links to the price of a similar shoot. The template includes a private review page where clients can leave notes on individual photos.
+An Astro portfolio for photographers and filmmakers, in Swedish and English. Watch a film, see what a similar shoot costs or [leave a test note on a shot](https://portfolio.lab37.io/en/work/tide?review=1).
 
 <a href="https://portfolio.lab37.io/en">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LAB37-Media/portfolio-starter/main/docs/phones-dark.png">
-    <img src="https://raw.githubusercontent.com/LAB37-Media/portfolio-starter/main/docs/phones.png" alt="Phase Studio on three phones. A gallery of chrome rings, the orange Coil homepage and a half-day shoot with prices in SEK.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LAB37-Media/phase/main/docs/phones-dark.png">
+    <img src="https://raw.githubusercontent.com/LAB37-Media/phase/main/docs/phones.png" alt="Phase Studio on three phones. A gallery of chrome rings, the orange Coil homepage and a half-day shoot with prices in SEK.">
   </picture>
 </a>
 
-We made the orange coil from 144 rings in Blender. Change the spacing or move the camera in [the scene file](https://github.com/LAB37-Media/portfolio-starter/blob/main/art/studio.py) to make your own loop.
+We made the orange coil from 144 rings in Blender. Change the spacing or move the camera in [the scene file](https://github.com/LAB37-Media/phase/blob/main/art/studio.py) to make your own loop.
 
-[**Live demo**](https://portfolio.lab37.io/en) · [På svenska](https://portfolio.lab37.io) · [Use the template](https://github.com/LAB37-Media/portfolio-starter/generate) · [Render the scenes](https://github.com/LAB37-Media/portfolio-starter/tree/main/art)
+[**Live demo**](https://portfolio.lab37.io/en) · [På svenska](https://portfolio.lab37.io) · [Use the template](https://github.com/LAB37-Media/phase/generate) · [Render the scenes](https://github.com/LAB37-Media/phase/tree/main/art)
 
 ## [Progg Timer](https://github.com/LAB37-Media/progg-timer)
 
